@@ -20,6 +20,8 @@ dependencies = [
     "pypdf",
     "beautifulsoup4",
     "requests",
+    "datasets",
+    "tiktoken",
     "sentence-transformers[cross-encoder]",
     "streamlit",
     "fastapi",
@@ -28,3 +30,14 @@ dependencies = [
     "pinecone",
     "newsapi-python",
 ]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "isort",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["index_rag*"]

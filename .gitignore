@@ -7,3 +7,5 @@ TODO.md
 response_cache.json
 *.egg-info
 *.drawio.bkp
+.cache/
+output/

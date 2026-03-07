@@ -101,6 +101,19 @@ print(response.choices[0].message.content)
 
 ## 📊 Performance That Speaks for Itself
 
+## Results
+
+Evaluation comparison (Index-RAG vs Baseline RAG):
+
+| Metric | Baseline RAG | Index-RAG | Improvement |
+|---|---:|---:|---:|
+| `precision@1` | `0.666667` | `0.833333` | 🟢 **+25.00%** |
+| `precision@5` | `0.366667` | `0.383333` | 🟢 **+4.55%** |
+| `mrr` | `0.819444` | `0.916667` | 🟢 **+11.86%** |
+| `ndcg@10` | `0.866228` | `0.933542` | 🟢 **+7.77%** |
+
+Evaluation script: [`index_rag/scripts/evaluate.py`](./index_rag/scripts/evaluate.py).
+
 | Feature | i-RAG | Traditional RAG | Reasoning-Based RAG |
 |-------------------|------------------------------|----------------|------------|
 | Citation Accuracy | ✅ Exact (URL + Page + Line) | ❌ Approximate | ✅ Exact   |
